@@ -2549,7 +2549,7 @@ export default function App() {
                         });
                       }
                     }}
-                    className="flex-1 text-xs font-bold bg-purple-50 border border-purple-200 rounded-xl px-2.5 py-2 text-slate-800 focus:outline-none"
+                    className="flex-1 min-w-0 text-xs font-bold bg-purple-50 border border-purple-200 rounded-xl px-2.5 py-2 text-slate-800 focus:outline-none"
                   >
                     <optgroup label="Studio AI Voices (Natural Human Speech)">
                       {STUDIO_VOICES.map((v) => (
@@ -2576,7 +2576,7 @@ export default function App() {
                         'narrator'
                       )
                     }
-                    className="px-3 py-2 rounded-xl bg-[#7C4DFF] text-white text-xs font-extrabold cursor-pointer"
+                    className="shrink-0 px-3 py-2 rounded-xl bg-[#7C4DFF] text-white text-xs font-extrabold cursor-pointer"
                   >
                     Test
                   </button>
@@ -2611,7 +2611,7 @@ export default function App() {
                         });
                       }
                     }}
-                    className="flex-1 text-xs font-bold bg-sky-50 border border-sky-200 rounded-xl px-2.5 py-2 text-slate-800 focus:outline-none"
+                    className="flex-1 min-w-0 text-xs font-bold bg-sky-50 border border-sky-200 rounded-xl px-2.5 py-2 text-slate-800 focus:outline-none"
                   >
                     <optgroup label="Studio AI Voices (Natural Human Speech)">
                       {STUDIO_VOICES.map((v) => (
@@ -2638,7 +2638,7 @@ export default function App() {
                         'sender'
                       )
                     }
-                    className="px-3 py-2 rounded-xl bg-sky-600 text-white text-xs font-extrabold cursor-pointer"
+                    className="shrink-0 px-3 py-2 rounded-xl bg-sky-600 text-white text-xs font-extrabold cursor-pointer"
                   >
                     Test
                   </button>
