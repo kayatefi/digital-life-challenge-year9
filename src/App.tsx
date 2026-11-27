@@ -121,8 +121,10 @@ function useDualVoiceEngine() {
     if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
     const synth = window.speechSynthesis;
     const loadVoices = () => {
-      const list = synth.getVoices();
-      if (list && list.length > 0) setBrowserVoices(list);
+      const list = synth
+        .getVoices()
+        .filter((v) => v.name.startsWith('Microsoft') && v.lang.startsWith('en'));
+      if (list.length > 0) setBrowserVoices(list);
     };
     loadVoices();
     if (typeof synth.addEventListener === 'function') {
